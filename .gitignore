@@ -1,0 +1,25 @@
+# OS
+.DS_Store
+
+# Local measurement and capture pages from review work, not part of the case study
+/ob
+/obt/
+/pos.html
+/live.html
+/nav.html
+
+# Images and data index.html no longer uses (kept locally, not published)
+/assets/app-store-badge-white.svg
+/assets/kit/
+/assets/phone/
+/assets/web/*-dark*.jpg
+/assets/web/command-*.jpg
+/assets/web/layouts-*.jpg
+/cs/duo-open-home.jpg
+/cs/film-frame-*.jpg
+/cs/kit-a-light-1000.jpg
+/cs/ob-1-today.jpg
+/cs/ob-4-discover.jpg
+/cs/ob-hero-role.jpg
+/cs/ob-demo-chapters.json
+/cs/tour-command*.jpg
